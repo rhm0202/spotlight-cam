@@ -362,9 +362,9 @@ AGPL-3.0으로 공개하거나 Ultralytics Enterprise 라이선스를 취득해�
 ## 개발팀
 
 **Anywhere Studio**
-- 2021161084 오현동
-- 2021161014 김동수
-- 2021161045 류황민
+- 오현동
+- 김동수
+- 류황민
 
 프로젝트 노션: [Project Hub](https://www.notion.so/Project-Hub-2eff017f3c8080caba0cdb1e919f17a5)
 
